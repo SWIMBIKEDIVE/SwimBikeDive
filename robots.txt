@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://swimbikedive.com/sitemap.xml
